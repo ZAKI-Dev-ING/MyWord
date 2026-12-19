@@ -65,6 +65,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -78,6 +79,48 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bold-text-option.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="italic-text.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Italic-txt16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bold-txt16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AColor-txt16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Underline-txt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="font-design.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Undo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Redo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\align-left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\align-left %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\center.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\right-alignment.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\align-justify.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
