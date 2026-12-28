@@ -122,5 +122,20 @@
   <ItemGroup>
     <None Include="Resources\align-justify.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Highlight-Color.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bullets.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Decrease.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Increase.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Decrease1.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
